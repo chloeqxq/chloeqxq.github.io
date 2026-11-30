@@ -16,7 +16,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=17" />
+  <link rel="stylesheet" href="css/style.css?v=18" />
 </head>
 <body>
   <!-- ============ NAV ============ -->
@@ -48,7 +48,7 @@
     <!-- ============ SIDEBAR ============ -->
     <aside class="sidebar">
       <div class="avatar">
-        <img src="assets/avatar.jpg" alt="Qixin Xiao" onerror="this.remove()" />
+        <img src="assets/avatar.jpg?v=2" alt="Qixin Xiao" onerror="this.remove()" />
         <div class="avatar-fallback">QX</div>
       </div>
 
@@ -99,12 +99,16 @@
             group at UC Berkeley as an incoming research intern.
           </p>
           <p>
-            My research interests lie in <em class="hl">Embodied AI</em>, <em class="hl">Humanoid Robot Learning</em>, and
-            <em class="hl">Neuro-Symbolic AI</em>, drawing inspiration from <em class="hl">Cognition</em> on how predictive models
-            of the physical world support reliable action. I am interested in enabling humanoid robots to perceive and interact
-            with the physical world, bridging multimodal perception and whole-body control. I also develop scalable
-            <em class="hl">World Models</em> that capture physical dynamics, and study how capabilities latent in foundation models
-            can be elicited and steered into reliable behavior, toward robots that act reliably in real-world physical interaction.
+            A humanoid stepping onto a stair must anticipate more than where its foot will land: contact changes its motion,
+            and that motion changes what its camera sees next. My research develops <em class="hl">physically structured world models</em>
+            that capture this interaction between a robot's body and its surroundings, and uses them to learn reliable behavior
+            for <em class="hl">humanoid robots</em>, connecting learning from perception with <em class="hl">dynamics and feedback control</em>.
+            My work spans world models grounded in the principle of least action, <em class="hl">multi-humanoid collaboration</em>
+            from egocentric perception, and evidence-grounded visual reasoning in video-language models.
+          </p>
+          <p>
+            Studying philosophy alongside computer science frames a question that guides my research:
+            <em>what must a model understand about the world to support action within it?</em>
           </p>
         </div>
       </section>
@@ -125,7 +129,7 @@
             </div>
             <p class="edu-line"><span class="k">GPA</span> 4.0 / 4.0 (A+ in all major courses)</p>
             <p class="edu-line"><span class="k">Grad Courses</span> Autonomous Robotics · Reinforcement Learning · Mobile Robotics · Action and Perception</p>
-            <p class="edu-line"><span class="k">Advisors</span> Prof. Maani Ghaffari, Prof. Stella Yu @ UMich · Prof. Mengdi Wang @ Princeton</p>
+            <p class="edu-line"><span class="k">Advisors</span> Prof. Maani Ghaffari, Prof. Stella Yu @ UMich · Prof. Mengdi Wang @ Princeton · Prof. Koushil Sreenath @ UC Berkeley</p>
           </div>
         </div>
       </section>
@@ -136,13 +140,13 @@
           <h2>News</h2>
         </div>
         <ul class="news">
-          <li><time>2026</time><span>Incoming research intern at <strong>UC Berkeley</strong> with <a href="https://hybrid-robotics.berkeley.edu/" target="_blank" rel="noopener">Prof. Koushil Sreenath</a> this winter.</span></li>
-          <li><time>2026</time><span><strong>LaWM</strong> and <strong>EgoCo</strong> submitted to <span class="venue-inline">CVPR 2027</span> (first author).</span></li>
-          <li><time>2026</time><span><strong>LaWM</strong> is now available on <a href="https://arxiv.org/abs/2605.08279" target="_blank" rel="noopener">arXiv</a> (first author) · <a href="https://chloeqxq.github.io/LaWM_ProjectPage/" target="_blank" rel="noopener">Project Page</a>.</span></li>
-          <li><time>2026</time><span><strong>GenEnv</strong> accepted to <span class="venue-inline">NeurIPS 2026</span> (co-first author).</span></li>
-          <li><time>2026</time><span><strong>MACD</strong> accepted to <span class="venue-inline">ICML 2026</span> (first author).</span></li>
-          <li><time>2026</time><span><strong>LongNav-R1</strong> accepted to <span class="venue-inline">RSS 2026</span>.</span></li>
-          <li><time>2026</time><span><strong>MoPe</strong> accepted to <span class="venue-inline">RSS 2026 Workshop</span> (sole author).</span></li>
+          <li class="n-pos"><span class="n-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 13h18"/></svg></span><time>2026</time><span>Incoming research intern at <strong>UC Berkeley</strong> with <a href="https://hybrid-robotics.berkeley.edu/" target="_blank" rel="noopener">Prof. Koushil Sreenath</a> this winter.</span></li>
+          <li class="n-sub"><span class="n-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4 20-7z"/></svg></span><time>2026</time><span><strong>LaWM</strong> and <strong>EgoCo</strong> submitted to <span class="venue-inline">CVPR 2027</span> (first author).</span></li>
+          <li class="n-pre"><span class="n-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M8 13h8M8 17h6"/></svg></span><time>2026</time><span><strong>LaWM</strong> is now available on <a href="https://arxiv.org/abs/2605.08279" target="_blank" rel="noopener">arXiv</a> (first author) · <a href="https://chloeqxq.github.io/LaWM_ProjectPage/" target="_blank" rel="noopener">Project Page</a>.</span></li>
+          <li class="n-acc"><span class="n-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="m8.5 14.5-1.5 7.5 5-3 5 3-1.5-7.5"/></svg></span><time>2026</time><span><strong>GenEnv</strong> accepted to <span class="venue-inline">NeurIPS 2026</span> (co-first author).</span></li>
+          <li class="n-acc"><span class="n-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="m8.5 14.5-1.5 7.5 5-3 5 3-1.5-7.5"/></svg></span><time>2026</time><span><strong>MACD</strong> accepted to <span class="venue-inline">ICML 2026</span> (first author).</span></li>
+          <li class="n-acc"><span class="n-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="m8.5 14.5-1.5 7.5 5-3 5 3-1.5-7.5"/></svg></span><time>2026</time><span><strong>LongNav-R1</strong> accepted to <span class="venue-inline">RSS 2026</span>.</span></li>
+          <li class="n-acc"><span class="n-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="9" r="6"/><path d="m8.5 14.5-1.5 7.5 5-3 5 3-1.5-7.5"/></svg></span><time>2026</time><span><strong>MoPe</strong> accepted to <span class="venue-inline">RSS 2026 Workshop</span> (sole author).</span></li>
         </ul>
       </section>
 

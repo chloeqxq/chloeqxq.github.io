@@ -257,7 +257,8 @@ strong { color: var(--ink); font-weight: 600; }
 /* ---------- news ---------- */
 .news { list-style: none; }
 .news li {
-  --c1: #60a5fa; --c2: #1d4ed8; --glow: rgba(37, 99, 235, 0.4);
+  --tile: linear-gradient(135deg, rgba(96, 165, 250, 0.28), rgba(29, 78, 216, 0.1));
+  --glow: rgba(37, 99, 235, 0.3);
   position: relative;
   display: grid;
   grid-template-columns: 34px 44px 1fr;
@@ -276,22 +277,21 @@ strong { color: var(--ink); font-weight: 600; }
   border-radius: 1px;
   background: var(--line);
 }
-.news .n-pos { --c1: #a78bfa; --c2: #6d28d9; --glow: rgba(124, 58, 237, 0.42); }
-.news .n-pre { --c1: #fdba74; --c2: #ea580c; --glow: rgba(234, 88, 12, 0.4); }
-.news .n-acc { --c1: #6ee7b7; --c2: #059669; --glow: rgba(5, 150, 105, 0.4); }
+.news .n-pos { --tile: linear-gradient(135deg, rgba(167, 139, 250, 0.3), rgba(109, 40, 217, 0.1)); --glow: rgba(124, 58, 237, 0.3); }
+.news .n-pre { --tile: linear-gradient(135deg, rgba(253, 186, 116, 0.34), rgba(234, 88, 12, 0.1)); --glow: rgba(234, 88, 12, 0.28); }
+.news .n-acc { --tile: linear-gradient(135deg, rgba(110, 231, 183, 0.32), rgba(5, 150, 105, 0.1)); --glow: rgba(5, 150, 105, 0.28); }
 .n-ico {
   display: grid;
   place-items: center;
   width: 34px; height: 34px;
   border-radius: 11px;
-  background: linear-gradient(135deg, var(--c1), var(--c2));
-  color: #fff;
-  box-shadow: 0 6px 14px -6px var(--glow), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+  background: var(--tile);
+  box-shadow: 0 6px 14px -8px var(--glow);
   margin-top: -5px;
   transition: transform .2s cubic-bezier(.34, 1.56, .64, 1), box-shadow .2s;
 }
-.n-ico svg { width: 17px; height: 17px; }
-.news li:hover .n-ico { transform: translateY(-2px) rotate(-8deg) scale(1.08); box-shadow: 0 10px 18px -6px var(--glow), inset 0 1px 0 rgba(255, 255, 255, 0.35); }
+.n-ico img { width: 24px; height: 24px; display: block; }
+.news li:hover .n-ico { transform: translateY(-2px) rotate(-8deg) scale(1.1); box-shadow: 0 10px 18px -8px var(--glow); }
 @media (prefers-reduced-motion: reduce) {
   .n-ico { transition: none; }
   .news li:hover .n-ico { transform: none; }

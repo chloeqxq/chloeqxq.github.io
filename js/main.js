@@ -6,7 +6,7 @@
   document.querySelector(".theme-toggle").addEventListener("click", () => {
     const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
     root.setAttribute("data-theme", next);
-    try { localStorage.setItem("theme", next); } catch (e) {}
+    try { localStorage.setItem("site-theme", next); } catch (e) {}
   });
 
   /* ---------- mobile nav ---------- */

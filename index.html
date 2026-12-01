@@ -30,18 +30,21 @@
     ]
   }
   </script>
+  <meta name="color-scheme" content="only light" />
   <script>
     (function () {
-      var t;
-      try { t = localStorage.getItem("theme"); } catch (e) {}
-      if (t !== "light" && t !== "dark") t = "light";
-      document.documentElement.setAttribute("data-theme", t);
+      var t = null;
+      try {
+        localStorage.removeItem("theme");
+        t = localStorage.getItem("site-theme");
+      } catch (e) {}
+      document.documentElement.setAttribute("data-theme", t === "dark" ? "dark" : "light");
     })();
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="css/style.css?v=22" />
+  <link rel="stylesheet" href="css/style.css?v=23" />
 </head>
 <body>
   <!-- ============ NAV ============ -->
@@ -443,6 +446,6 @@
     </main>
   </div>
 
-  <script src="js/main.js?v=4"></script>
+  <script src="js/main.js?v=5"></script>
 </body>
 </html>

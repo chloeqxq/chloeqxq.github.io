@@ -8,11 +8,6 @@
     root.setAttribute("data-theme", next);
     try { localStorage.setItem("theme", next); } catch (e) {}
   });
-  matchMedia("(prefers-color-scheme: dark)").addEventListener("change", (e) => {
-    let saved = null;
-    try { saved = localStorage.getItem("theme"); } catch (err) {}
-    if (!saved) root.setAttribute("data-theme", e.matches ? "dark" : "light");
-  });
 
   /* ---------- mobile nav ---------- */
   const toggle = document.querySelector(".nav-toggle");

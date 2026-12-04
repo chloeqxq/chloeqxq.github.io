@@ -333,6 +333,8 @@ strong { color: var(--ink); font-weight: 600; }
   place-items: center;
 }
 .thumb img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; padding: 6px; }
+.thumb.video video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.thumb .speed { position: absolute; right: 5px; bottom: 5px; padding: 0 6px; border-radius: 4px; background: rgba(0, 0, 0, 0.6); color: #fff; font-size: 11px; line-height: 1.6; }
 .thumb.placeholder { background: var(--bg-soft); }
 .thumb.placeholder span { font-size: 15px; font-weight: 600; color: var(--muted); letter-spacing: .3px; }
 
